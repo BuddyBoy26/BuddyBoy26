@@ -4,7 +4,7 @@
 <div style="display:flex">
 - <h1 align="center">Hi!! 👋, I'm Pritvik</h1>
   
-- I am an aspiring **Quant Researcher and Full Stack Developer**!
+- I am an aspiring **AI based Full Stack Developer**!
 - I am currently a fourth year undergraduate student pursuing Manufacturing Science and Engineering at IIT Kharagpur.
 - I'm currently learning **Development, AI, Finance, Maths** and other amazing stuff...
 
