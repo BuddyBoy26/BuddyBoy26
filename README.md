@@ -19,7 +19,7 @@
 
 - Ask me about my secret recipe for a perfectly seasoned codebase.
 
-- I need companions to forge ahead and conquer the realm of quanititative finance
+- I need companions to forge ahead and conquer the realm of AI
   
   If you are up for it, then you can reach out to me here: <a>pritvikps26@gmail.com</a> 🤝
 
