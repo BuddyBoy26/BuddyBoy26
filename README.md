@@ -10,7 +10,7 @@
 
 </div>
 
--  <h3> You can either find me on here..... or sleeping on the couch.</h3>
+-  <h3> You can either find here..... or sleeping on the couch.</h3>
 
 
 - I’m currently working on building the **perfect** portfolio (GitHub and Stock) (Attempt #26)
